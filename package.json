@@ -1,0 +1,13 @@
+{
+  "name": "jira-worklog-assistant",
+  "version": "1.0.0",
+  "description": "Local web app to automate Jira worklog registration",
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev": "concurrently \"npm run dev --prefix frontend\" \"npm run dev --prefix backend\"",
+    "start": "concurrently \"npm run preview --prefix frontend\" \"npm start --prefix backend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
